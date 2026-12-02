@@ -5,3 +5,4 @@ python-logging/data
 python-logging/kibana-latest/
 python-logging/logstash*.jar
 *.mov
+.claude/worktrees/
