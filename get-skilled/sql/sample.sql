@@ -1,0 +1,4 @@
+SELECT *
+FROM trips
+ORDER BY RANDOM()
+LIMIT 3;

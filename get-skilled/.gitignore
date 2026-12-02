@@ -1,0 +1,2 @@
+*.parquet
+.claude/skills/query-db/bin/

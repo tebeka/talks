@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(psql:*)",
+      "Bash(docker exec:*)",
+      "Bash(make psql:*)",
+      "Bash(make psql-agent:*)"
+    ]
+  }
+}
