@@ -22,7 +22,7 @@ URL: [353.solutions/c/cml20/](http://353.solutions/c/cml/)
 ## Links
 - [Pandas](https://pandas.pydata.org/)
 - [Python for Data Analysis](https://www.oreilly.com/library/view/python-for-data/9781491957653/) book
-- [10 minutes to Pandas](https://pandas.pydata.org/pandas-docs/stable/getting_started/10min.html)
+- [10 minutes to Pandas](https://pandas.pydata.org/docs/user_guide/10min.html)
 - [User Guide](https://pandas.pydata.org/pandas-docs/stable/user_guide/index.html)
 - [Pandas head to tail](https://github.com/TomAugspurger/pandas-head-to-tail/blob/master/notebooks/00-README.ipynb)
 - [Modern Pandas](https://tomaugspurger.github.io/modern-1-intro.html)
