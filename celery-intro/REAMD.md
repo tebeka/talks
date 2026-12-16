@@ -4,7 +4,7 @@
 * http://docs.celeryproject.org/en/latest/getting-started/first-steps-with-celery.html
 * Open `tasks.py`
 * Go over `celery = Celery(...` configuration
-    * Show http://docs.celeryproject.org/en/latest/configuration.html#configuration
+    * Show https://docs.celeryq.dev/en/latest/userguide/configuration.html#configuration
     * Error email
 * celery -A tasks worker --loglevel=info
     * Show outpot
